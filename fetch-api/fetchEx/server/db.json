@@ -1,0 +1,44 @@
+{
+    "product":[
+        {
+            "id":1,
+            "product_name":"Iphone 6",
+            "img":"",
+            "price":100,
+            "quantity": 6,
+            "create_at": 2025
+        },
+        {
+            "id":2,
+            "product_name":"Iphone 7",
+            "img":"",
+            "price":200,
+            "quantity": 7,
+            "create_at": 2025
+        },
+        {
+            "id":1,
+            "product_name":"Iphone 8",
+            "img":"",
+            "price":300,
+            "quantity": 8,
+            "create_at": 2025
+        },
+        {
+            "id":1,
+            "product_name":"Iphone X",
+            "img":"",
+            "price":400,
+            "quantity": 10,
+            "create_at": 2025
+        },
+        {
+            "id":1,
+            "product_name":"Iphone 11",
+            "img":"",
+            "price":500,
+            "quantity": 11,
+            "create_at": 2025
+        }
+    ]
+}

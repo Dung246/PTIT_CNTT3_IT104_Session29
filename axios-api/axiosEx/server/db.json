@@ -1,0 +1,22 @@
+{
+  "students": [
+    {
+      "id": 4,
+      "name": "Bàng Đệ Tam",
+      "email": "tam@gmail.com",
+      "address": "Đà Nẵng",
+      "phone": "0987654321",
+      "status": true,
+      "create_at": 2025
+    },
+    {
+      "name": "Bàng Trọng Tú",
+      "email": "tu@gmail.com",
+      "address": "Cao Bằng",
+      "phone": "0987654321",
+      "status": "true",
+      "create_at": 2025,
+      "id": 7
+    }
+  ]
+}
